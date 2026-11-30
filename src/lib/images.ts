@@ -1,0 +1,30 @@
+export const img = (id: string, w = 1200) =>
+  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+
+export const IDS = {
+  hero: '1519741497674-611481863552',
+  couple: '1522673607200-164d1b6ce486',
+  ceremony: '1465495976277-4387d4b0b4c6',
+  rings: '1515934751635-c81c6bc9a2d8',
+  table: '1529636798458-92182e662485',
+  bouquet: '1525772764200-be829a350797',
+  reception: '1519225421980-715cb0215aed',
+  guest: '1542038784456-1ea8e935640e',
+  portrait: '1583939003579-730e3918a45a',
+  venue: '1510076857177-7470076d4098',
+  detail: '1591604466107-ec97de577aff',
+  flowers: '1532712938310-34cb3982ef74',
+  cake: '1545232979-8bf68ee9b1af',
+  dance: '1523438885200-e635ba2c371e',
+  invitation: '1519167758481-83f550bb49b3',
+  seating: '1550005809-91ad75fb315f',
+  album: '1507003211169-0a1dd7228f2d',
+  guide: '1521572267360-ee0c2909d518',
+  gift: '1469371670807-013ccf25f16a',
+  process: '1517457373958-b7bdd4587205',
+  about: '1530023367847-a683933f4172',
+  extra1: '1529626455594-4ff0802cfb7e',
+  extra2: '1544005313-94ddf0286df2',
+  extra3: '1519671482749-fd09be7ccebf',
+  extra4: '1492684223066-81342ee5ff30',
+};
