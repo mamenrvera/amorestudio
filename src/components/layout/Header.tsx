@@ -75,7 +75,7 @@ export default function Header() {
                 {n.label}
               </button>
             ))}
-            <Button to="/#contacto" variant="primary" className="w-full">Solicitar presupuesto</Button>
+            <Button to="/#contacto" variant="primary" className="w-full">Contactar</Button>
           </Container>
         </div>
       )}

@@ -45,7 +45,7 @@ export default function Hero() {
             className="mt-10 flex flex-wrap gap-4"
           >
             <Button href="#soluciones" variant="light">Descubrir nuestras soluciones</Button>
-            <Button href="#contacto" variant="outline" className="!border-ivory !text-ivory hover:!bg-ivory hover:!text-ink">Solicitar presupuesto</Button>
+            <Button href="#contacto" variant="outline" className="!border-ivory !text-ivory hover:!bg-ivory hover:!text-ink">Contactar</Button>
           </motion.div>
         </div>
       </div>

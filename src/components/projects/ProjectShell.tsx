@@ -76,7 +76,7 @@ export default function ProjectShell({ project, demo }: { project: Project; demo
             <h2 className="font-serif text-4xl md:text-5xl">¿Os encaja esta solución?</h2>
             <p className="mt-4 text-ivory/70 max-w-xl mx-auto">Solicitad información y os prepararemos una propuesta a medida.</p>
             <div className="mt-8 flex justify-center gap-4 flex-wrap">
-              <Link to="/#contacto" className="inline-flex items-center px-7 py-3 text-[13px] tracking-[0.18em] uppercase font-medium bg-ivory text-ink rounded-sm hover:bg-cream transition-colors">Solicitar presupuesto</Link>
+              <Link to="/#contacto" className="inline-flex items-center px-7 py-3 text-[13px] tracking-[0.18em] uppercase font-medium bg-ivory text-ink rounded-sm hover:bg-cream transition-colors">Contactar</Link>
               <Link to="/" className="inline-flex items-center px-7 py-3 text-[13px] tracking-[0.18em] uppercase font-medium border border-ivory text-ivory rounded-sm hover:bg-ivory hover:text-ink transition-colors">Volver al portafolio</Link>
             </div>
           </Reveal>
