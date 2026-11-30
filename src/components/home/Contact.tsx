@@ -72,6 +72,10 @@ export default function Contact() {
                 title="Contadnos vuestra idea."
                 subtitle="Estaremos encantados de diseñar la experiencia digital de vuestra boda. Respondemos en menos de 48 horas."
               />
+              <div className="mt-8 space-y-2 text-sm text-ink-soft">
+                <p>mamenromerovera@gmail.com</p>
+                <p>+34 644 850 179</p>
+              </div>
             </Reveal>
           </div>
           <div className="md:col-span-7">
