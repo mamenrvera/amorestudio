@@ -17,7 +17,7 @@ export default function SolutionsSection() {
             <SectionHeading
               eyebrow="Nuestras soluciones"
               title="Diferentes formas de acompañaros, un mismo cuidado."
-              subtitle="Cada proyecto nace de una necesidad real de las parejas. Explorad las demos y descubrid cómo podemos ayudaros."
+              subtitle="Cada proyecto nace de una necesidad real de las parejas. Podemos implementar cualquier idea que tengáis y adaptarla a la temática de vuestra boda. Explorad las demos y descubrid cómo podemos ayudaros."
             />
             <p className="text-sm text-muted max-w-xs">Desplazad para descubrir cada solución.</p>
           </div>
