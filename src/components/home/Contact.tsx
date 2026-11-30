@@ -29,6 +29,8 @@ export default function Contact() {
   const [form, setForm] = useState<Form>(empty);
   const [errors, setErrors] = useState<Partial<Form>>({});
   const [sent, setSent] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [submitError, setSubmitError] = useState('');
 
   const validate = () => {
     const e: Partial<Form> = {};
@@ -40,12 +42,25 @@ export default function Contact() {
     return Object.keys(e).length === 0;
   };
 
-  const submit = (ev: React.FormEvent) => {
+  const submit = async (ev: React.FormEvent) => {
     ev.preventDefault();
     if (!validate()) return;
-    // Estructura preparada para integrar un servicio de envío de emails (Resend, EmailJS, etc.)
-    setSent(true);
-    setForm(empty);
+    setLoading(true);
+    setSubmitError('');
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(form),
+      });
+      if (!res.ok) throw new Error('send_failed');
+      setSent(true);
+      setForm(empty);
+    } catch {
+      setSubmitError('No se pudo enviar el mensaje. Inténtadlo de nuevo o escribid a mamenromerovera@gmail.com.');
+    } finally {
+      setLoading(false);
+    }
   };
 
   const field = (key: keyof Form, label: string, type = 'text', required = false) => (
@@ -118,7 +133,10 @@ export default function Contact() {
                     />
                     {errors.message && <span className="text-xs text-red-700 mt-1 block">{errors.message}</span>}
                   </label>
-                  <Button type="submit" variant="primary">Quiero mi proyecto</Button>
+                  {submitError && <p className="text-sm text-red-700">{submitError}</p>}
+                  <Button type="submit" variant="primary" className={loading ? 'opacity-60 pointer-events-none' : ''}>
+                    {loading ? 'Enviando...' : 'Quiero mi proyecto'}
+                  </Button>
                 </form>
               )}
             </Reveal>
