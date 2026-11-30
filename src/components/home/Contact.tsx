@@ -19,11 +19,10 @@ type Form = {
   email: string;
   date: string;
   solution: string;
-  budget: string;
   message: string;
 };
 
-const empty: Form = { name: '', email: '', date: '', solution: '', budget: '', message: '' };
+const empty: Form = { name: '', email: '', date: '', solution: '', message: '' };
 
 export default function Contact() {
   const [form, setForm] = useState<Form>(empty);
@@ -122,7 +121,6 @@ export default function Contact() {
                       {errors.solution && <span className="text-xs text-red-700 mt-1 block">{errors.solution}</span>}
                     </label>
                   </div>
-                  {field('budget', 'Presupuesto aproximado (opcional)', 'text')}
                   <label className="block">
                     <span className="text-[11px] tracking-[0.2em] uppercase text-muted">Mensaje *</span>
                     <textarea

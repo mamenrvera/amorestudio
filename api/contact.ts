@@ -6,7 +6,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const { name, email, date, solution, budget, message } = req.body || {};
+  const { name, email, date, solution, message } = req.body || {};
 
   if (!name || !email || !solution || !message) {
     return res.status(400).json({ error: 'Missing required fields' });
@@ -31,7 +31,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         <p><strong>Email:</strong> ${email}</p>
         <p><strong>Fecha de la boda:</strong> ${date || '-'}</p>
         <p><strong>Solución:</strong> ${solution}</p>
-        <p><strong>Presupuesto:</strong> ${budget || '-'}</p>
         <p><strong>Mensaje:</strong></p>
         <p>${message}</p>
       `,
