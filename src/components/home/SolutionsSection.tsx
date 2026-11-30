@@ -15,8 +15,8 @@ export default function SolutionsSection() {
         <Reveal>
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-16">
             <SectionHeading
-              eyebrow="Nuestras seis soluciones"
-              title="Seis formas de acompañaros, un mismo cuidado."
+              eyebrow="Nuestras soluciones"
+              title="Diferentes formas de acompañaros, un mismo cuidado."
               subtitle="Cada proyecto nace de una necesidad real de las parejas. Explorad las demos y descubrid cómo podemos ayudaros."
             />
             <p className="text-sm text-muted max-w-xs">Desplazad para descubrir cada solución.</p>
